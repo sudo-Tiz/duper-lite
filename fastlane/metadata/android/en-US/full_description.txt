@@ -1,0 +1,12 @@
+duper is an ultra-minimal, 100% open-source app to locate a lost phone via SMS.
+
+Set a single keyword. When your phone is locked, an incoming SMS whose body is exactly that keyword makes the phone:
+
+* Ring at full volume on the alarm stream (bypasses Do Not Disturb)
+* Blink the flashlight, even with the screen off
+* Vibrate
+* Show a notification with the sender's number
+
+The alert stops after one minute or as soon as you unlock the phone. Each effect (ring, flash, vibrate) can be turned on or off individually.
+
+Built on the suckless / KISS philosophy: no external dependencies, no internet permission, no tracking, no ads, no cloud, no logs. Just the minimum permissions needed to do one job well.
