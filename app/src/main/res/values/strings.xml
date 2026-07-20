@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">duper</string>
+
+    <string name="keyword_label">Trigger keyword</string>
+    <string name="keyword_hint">e.g. duper</string>
+    <string name="toggle_ring">Ring</string>
+    <string name="toggle_flash">Flash</string>
+    <string name="toggle_vibrate">Vibrate</string>
+    <string name="choose_ringtone">Choose ringtone</string>
+    <string name="ringtone_picker_title">Select alert ringtone</string>
+    <string name="ringtone_default">Default alarm sound</string>
+    <string name="ringtone_current">Current: %1$s</string>
+    <string name="hint">Send an SMS containing exactly the keyword to a locked phone to make it ring, flash and vibrate. The alert stops after 1 minute or when the phone is unlocked.</string>
+
+    <string name="channel_name">Alert</string>
+    <string name="alert_title">duper alert</string>
+    <string name="alert_text_from">Triggered by %1$s</string>
+    <string name="alert_text_unknown">Triggered by SMS</string>
+</resources>

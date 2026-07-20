@@ -1,0 +1,4 @@
+<resources>
+    <!-- Dark theme, selected automatically when the system is in dark mode. -->
+    <style name="Theme.Duper" parent="@android:style/Theme.Material" />
+</resources>
